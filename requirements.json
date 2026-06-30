@@ -1,0 +1,40 @@
+{
+  "project_name": "منصة إلكترونية لاستقبال طلبات الطعام مع نظام دفع وتوصيل",
+  "project_type": "ecommerce",
+  "color_palette": "emerald-600 and teal-500",
+  "modules": [
+    "restaurants",
+    "orders",
+    "payments",
+    "deliveries"
+  ],
+  "pages": [
+    "index",
+    "login",
+    "register",
+    "restaurant_list",
+    "order_list",
+    "payment_history",
+    "delivery_status"
+  ],
+  "permissions": {
+    "guest": [
+      "index",
+      "login"
+    ],
+    "user": [
+      "index",
+      "login",
+      "restaurant_list",
+      "order_list"
+    ],
+    "admin": [
+      "index",
+      "login",
+      "restaurant_list",
+      "order_list",
+      "payment_history",
+      "delivery_status"
+    ]
+  }
+}
